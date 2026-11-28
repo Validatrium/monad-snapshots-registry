@@ -2,12 +2,12 @@
   "validator": "Validatrium",
   "network": "monad-testnet",
   "snapshot": {
-    "block": 82692746,
-    "url": "https://snap.validatrium.com/monad/82692746_backup_testnet_20261125.tar.zst",
-    "checksum_url": "https://snap.validatrium.com/monad/82692746_backup_testnet_20261125.tar.zst.sha256",
+    "block": 83543453,
+    "url": "https://snap.validatrium.com/monad/83543453_backup_testnet_20261128.tar.zst",
+    "checksum_url": "https://snap.validatrium.com/monad/83543453_backup_testnet_20261128.tar.zst.sha256",
     "size": "11GiB",
-    "size_bytes": 11783469811,
+    "size_bytes": 11797624331,
     "compression": "tar.zst",
-    "updated_at": "2026-11-25T14:24:33Z"
+    "updated_at": "2026-11-28T14:24:44Z"
   }
 }
